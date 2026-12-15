@@ -1,0 +1,240 @@
+<svg width="900" height="336" viewBox="0 0 900 336" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="galBg" x1="0" y1="0" x2="900" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060919"/>
+      <stop offset="50%" stop-color="#0e1030"/>
+      <stop offset="100%" stop-color="#1b0f3b"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#4f46e5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#060919" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="45%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.2"/>
+    </radialGradient>
+
+    <linearGradient id="ring1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="ring2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="900" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#9333ea" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <filter id="starGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="galClip">
+      <rect width="900" height="336" rx="16"/>
+    </clipPath>
+
+    <style>
+      .pulse { animation: pulseAnim 4s ease-in-out infinite; }
+      .tw1 { animation: tw 3.4s ease-in-out infinite; }
+      .tw2 { animation: tw 4.6s ease-in-out 1.2s infinite; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes tw {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.95; }
+      }
+      .header-label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        fill: #a78bfa;
+        letter-spacing: 2px;
+      }
+      .core-label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #e2e8f0;
+        letter-spacing: 0.8px;
+      }
+      .core-sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 9px;
+        font-weight: 600;
+        fill: #c4b5fd;
+        letter-spacing: 0.6px;
+      }
+      .node-pill {
+        fill: #0f132e;
+        fill-opacity: 0.92;
+        stroke-width: 1.2;
+      }
+      .node-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 600;
+        fill: #e2e8f0;
+        letter-spacing: 0.3px;
+      }
+      .legend-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+        fill: #94a3b8;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#galClip)">
+    <rect width="900" height="336" fill="url(#galBg)"/>
+    <rect width="900" height="336" fill="url(#coreGlow)"/>
+
+    <!-- Background subtle stars -->
+    <circle cx="52" cy="48" r="1.3" fill="#c4b5fd" class="tw1"/>
+    <circle cx="118" cy="248" r="1.4" fill="#93c5fd" class="tw2"/>
+    <circle cx="215" cy="44" r="1.1" fill="#e2e8f0" class="tw1"/>
+    <circle cx="712" cy="46" r="1.3" fill="#c4b5fd" class="tw2"/>
+    <circle cx="842" cy="78" r="1.5" fill="#93c5fd" class="tw1"/>
+    <circle cx="806" cy="256" r="1.3" fill="#a78bfa" class="tw2"/>
+    <circle cx="64" cy="182" r="1.2" fill="#e0e7ff" class="tw1"/>
+    <circle cx="854" cy="184" r="1.2" fill="#c4b5fd" class="tw2"/>
+
+    <!-- Section title -->
+    <text x="450" y="32" text-anchor="middle" dominant-baseline="central" class="header-label">✦ TECH GALAXY • STACK &amp; INFRAESTRUTURA</text>
+
+    <!-- Orbital ellipses -->
+    <ellipse cx="450" cy="170" rx="148" ry="52" stroke="url(#ring1)" stroke-width="1.3" fill="none"/>
+    <ellipse cx="450" cy="170" rx="268" ry="86" stroke="url(#ring2)" stroke-width="1.1" stroke-dasharray="5 6" fill="none"/>
+    <ellipse cx="450" cy="170" rx="386" ry="114" stroke="url(#ring2)" stroke-width="1" fill="none"/>
+
+    <!-- Subtle connecting arm lines from core -->
+    <g stroke="#7c3aed" stroke-opacity="0.22" stroke-width="1">
+      <line x1="450" y1="170" x2="320" y2="144"/>
+      <line x1="450" y1="170" x2="580" y2="144"/>
+      <line x1="450" y1="170" x2="332" y2="198"/>
+      <line x1="450" y1="170" x2="568" y2="198"/>
+    </g>
+
+    <!-- Central Galaxy Core -->
+    <circle cx="450" cy="170" r="36" fill="url(#sunCore)" class="pulse" filter="url(#starGlow)"/>
+    <circle cx="450" cy="170" r="25" fill="#1e1b4b" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="450" y="164" text-anchor="middle" dominant-baseline="central" class="core-label">CORE</text>
+    <text x="450" y="178" text-anchor="middle" dominant-baseline="central" class="core-sub">DEV • NET</text>
+
+    <!-- INNER ORBIT — Core Systems (#a855f7) -->
+    <!-- Java -->
+    <g transform="translate(278, 128)">
+      <rect width="84" height="30" rx="15" class="node-pill" stroke="#a855f7"/>
+      <circle cx="16" cy="15" r="4" fill="#a855f7" filter="url(#starGlow)"/>
+      <text x="51" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Java</text>
+    </g>
+    <!-- C / C++ -->
+    <g transform="translate(538, 128)">
+      <rect width="94" height="30" rx="15" class="node-pill" stroke="#a855f7"/>
+      <circle cx="16" cy="15" r="4" fill="#a855f7" filter="url(#starGlow)"/>
+      <text x="56" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">C / C++</text>
+    </g>
+    <!-- Lua -->
+    <g transform="translate(292, 186)">
+      <rect width="80" height="30" rx="15" class="node-pill" stroke="#a855f7"/>
+      <circle cx="16" cy="15" r="4" fill="#a855f7" filter="url(#starGlow)"/>
+      <text x="49" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Lua</text>
+    </g>
+    <!-- C# -->
+    <g transform="translate(528, 186)">
+      <rect width="76" height="30" rx="15" class="node-pill" stroke="#a855f7"/>
+      <circle cx="16" cy="15" r="4" fill="#a855f7" filter="url(#starGlow)"/>
+      <text x="47" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">C#</text>
+    </g>
+
+    <!-- MIDDLE ORBIT — Languages & Web (#38bdf8) -->
+    <!-- Python -->
+    <g transform="translate(402, 68)">
+      <rect width="96" height="30" rx="15" class="node-pill" stroke="#38bdf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#38bdf8" filter="url(#starGlow)"/>
+      <text x="57" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Python</text>
+    </g>
+    <!-- SQL -->
+    <g transform="translate(410, 240)">
+      <rect width="80" height="30" rx="15" class="node-pill" stroke="#38bdf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#38bdf8" filter="url(#starGlow)"/>
+      <text x="49" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">SQL</text>
+    </g>
+    <!-- JavaScript -->
+    <g transform="translate(164, 88)">
+      <rect width="114" height="30" rx="15" class="node-pill" stroke="#38bdf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#38bdf8" filter="url(#starGlow)"/>
+      <text x="66" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">JavaScript</text>
+    </g>
+    <!-- TypeScript -->
+    <g transform="translate(622, 88)">
+      <rect width="114" height="30" rx="15" class="node-pill" stroke="#38bdf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#38bdf8" filter="url(#starGlow)"/>
+      <text x="66" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">TypeScript</text>
+    </g>
+    <!-- HTML & CSS -->
+    <g transform="translate(168, 220)">
+      <rect width="120" height="30" rx="15" class="node-pill" stroke="#38bdf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#38bdf8" filter="url(#starGlow)"/>
+      <text x="69" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">HTML &amp; CSS</text>
+    </g>
+
+    <!-- OUTER ORBIT — Infra, Redes & Tools (#818cf8) -->
+    <!-- Linux -->
+    <g transform="translate(42, 155)">
+      <rect width="88" height="30" rx="15" class="node-pill" stroke="#818cf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#818cf8" filter="url(#starGlow)"/>
+      <text x="53" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Linux</text>
+    </g>
+    <!-- Docker -->
+    <g transform="translate(764, 155)">
+      <rect width="94" height="30" rx="15" class="node-pill" stroke="#818cf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#818cf8" filter="url(#starGlow)"/>
+      <text x="56" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Docker</text>
+    </g>
+    <!-- Redes & Infra -->
+    <g transform="translate(604, 220)">
+      <rect width="136" height="30" rx="15" class="node-pill" stroke="#818cf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#818cf8" filter="url(#starGlow)"/>
+      <text x="77" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Redes &amp; Infra</text>
+    </g>
+    <!-- Git & GitHub -->
+    <g transform="translate(32, 96)">
+      <rect width="118" height="30" rx="15" class="node-pill" stroke="#818cf8"/>
+      <circle cx="16" cy="15" r="3.8" fill="#818cf8" filter="url(#starGlow)"/>
+      <text x="68" y="15" text-anchor="middle" dominant-baseline="central" class="node-text">Git &amp; GitHub</text>
+    </g>
+
+    <!-- Legend -->
+    <g transform="translate(226, 304)">
+      <circle cx="6" cy="0" r="4" fill="#a855f7"/>
+      <text x="16" y="0" dominant-baseline="central" class="legend-text">Core &amp; Sistemas</text>
+
+      <circle cx="168" cy="0" r="4" fill="#38bdf8"/>
+      <text x="178" y="0" dominant-baseline="central" class="legend-text">Linguagens &amp; Web</text>
+
+      <circle cx="338" cy="0" r="4" fill="#818cf8"/>
+      <text x="348" y="0" dominant-baseline="central" class="legend-text">Infraestrutura &amp; Tools</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.75" y="0.75" width="898.5" height="334.5" rx="15.25" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  </g>
+</svg>
