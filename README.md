@@ -17,6 +17,10 @@
 
 <br />
 
+Olá! Sou o **João Alex Garcia**, estudante de **Ciência da Computação** na **EEP (Escola de Engenharia de Piracicaba)**.
+
+Tenho foco em desenvolvimento com **Java, C, C++ e Lua**, atuação em **Redes, Servidores e Infraestrutura**, e sou colaborador na **Cranko Enterprise**.
+
 ---
 
 ### Tech Galaxy
