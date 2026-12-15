@@ -42,6 +42,17 @@ Tenho foco em desenvolvimento com **Java, C, C++ e Lua**, atuação em **Redes, 
 
 ---
 
+### Sobre mim
+
+- 🎓 Estudante de **Ciência da Computação** na **EEP (Escola de Engenharia de Piracicaba)**
+- 💻 Desenvolvimento focado em **Java, C, C++, C#, Python e Lua**
+- 🌐 Experiência e interesse em **Redes, Servidores e Infraestrutura**
+- 🚀 Colaborador na **Cranko Enterprise**
+
+<br />
+
+---
+
 ### GitHub Stats
 
 <div align="center">
@@ -52,5 +63,5 @@ Tenho foco em desenvolvimento com **Java, C, C++ e Lua**, atuação em **Redes, 
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MonzaShark/MonzaShark/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha de contribuições — MonzaShark" width="100%" />
+  <img src="https://raw.githubusercontent.com/MonzaShark/MonzaShark/output/github-contribution-grid-snake-dark.svg?v=2" alt="Cobrinha de contribuições — MonzaShark" width="100%" />
 </div>
