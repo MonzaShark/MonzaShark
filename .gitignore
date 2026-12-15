@@ -10,3 +10,7 @@ desktop.ini
 # Arquivos temporários
 *.tmp
 *.bak
+
+# Referências visuais e backups locais (não publicar no perfil)
+references/
+versions/
